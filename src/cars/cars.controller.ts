@@ -1,5 +1,6 @@
 import { Controller, Get, Post, Delete, Put, Param, ParseIntPipe, Body, Patch, ParseUUIDPipe } from '@nestjs/common';
 import { CarsService } from './cars.service';
+import { CreateCarDto } from './dto/create-car-dto';
 
 @Controller('cars')
 export class CarsController {
@@ -20,16 +21,16 @@ export class CarsController {
     }
 
     @Post()
-    createCar(@Body() body: any) {
-        return body;
+    createCar(@Body() createCarDto: CreateCarDto) {
+        return createCarDto;
     }
 
     @Patch(':id')
     updateCar(
         @Param('id', ParseUUIDPipe) id: string,
-        @Body() body:any
+        @Body() createCarDto: CreateCarDto
     ) {
-        return body;
+        return createCarDto;
     }
 
     @Delete(':id')
