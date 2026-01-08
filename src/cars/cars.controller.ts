@@ -1,8 +1,9 @@
-import { Controller, Get, Post, Delete, Put, Param, ParseIntPipe, Body, Patch, ParseUUIDPipe } from '@nestjs/common';
+import { Controller, Get, Post, Delete, Put, Param, ParseIntPipe, Body, Patch, ParseUUIDPipe, UsePipes, ValidationPipe } from '@nestjs/common';
 import { CarsService } from './cars.service';
 import { CreateCarDto } from './dto/create-car-dto';
 
 @Controller('cars')
+//@UsePipes( ValidationPipe )
 export class CarsController {
 
     constructor(
