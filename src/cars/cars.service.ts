@@ -6,12 +6,12 @@ import { CreateCarDto, UpdateCarDto} from './dto'
 export class CarsService {
 
     private cars:Car[] = [
-        {
-            id: uuid(),
-            brand: 'Toyota',
-            model:'Corolla',
+        // {
+        //     id: uuid(),
+        //     brand: 'Toyota',
+        //     model:'Corolla',
 
-        },
+        // },
         // {
         //     id: uuid(),
         //     brand: 'Honda',
