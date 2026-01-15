@@ -12,17 +12,17 @@ export class CarsService {
             model:'Corolla',
 
         },
-        {
-            id: uuid(),
-            brand: 'Honda',
-            model:'Civic',
+        // {
+        //     id: uuid(),
+        //     brand: 'Honda',
+        //     model:'Civic',
 
-        },
-        {
-            id: uuid(),
-            brand: 'Jeep',
-            model:'Cheroke',
-        }
+        // },
+        // {
+        //     id: uuid(),
+        //     brand: 'Jeep',
+        //     model:'Cheroke',
+        // }
     ];
 
     create(createCarDto: CreateCarDto){

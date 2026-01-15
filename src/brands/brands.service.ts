@@ -7,11 +7,11 @@ import { Brand } from './entities/brand.entity';
 @Injectable()
 export class BrandsService {
   private brands: Brand[] = [
-    {
-      id: uudi(),
-      name: 'toyota',
-      createdAt: new Date().getTime(),
-    }
+    // {
+    //   id: uudi(),
+    //   name: 'toyota',
+    //   createdAt: new Date().getTime(),
+    // }
   ];
   create(createBrandDto: CreateBrandDto) {
     const brand: Brand={
@@ -45,6 +45,7 @@ export class BrandsService {
       }
       return brand;
     })
+    return brandDB
   }
 
   remove(id: string) {
